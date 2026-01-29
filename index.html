@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ghanti</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  background:#f2f2f2;
+  font-family:Arial,sans-serif;
+}
+.bell{
+  font-size:140px;
+  cursor:pointer;
+}
+p{
+  font-size:18px;
+  margin-top:10px;
+}
+small{
+  margin-top:20px;
+  color:#666;
+}
+</style>
+</head>
+<body>
+
+<div class="bell" onclick="playBell()">🔔</div>
+<p>Click the bell</p>
+
+<audio id="bellSound">
+  <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function playBell(){
+  const sound = document.getElementById("bellSound");
+  sound.currentTime = 0;
+  sound.play();
+}
+</script>
+
+<small>Independent civic experiment</small>
+
+</body>
+</html>
